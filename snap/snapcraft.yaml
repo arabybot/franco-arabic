@@ -1,0 +1,45 @@
+name: franco-arabic
+title: Franco Arabic
+summary: Turn Franco Arabic (Arabizi) into Arabic script in the terminal
+description: |
+  People type Arabic in Latin letters and digits: `ana 3ayez a3raf el se3r`. This program writes it in
+  Arabic script, Egyptian first, and works without the internet.
+
+      franco-arabic "ana 3ayez a3raf el se3r"
+      cat chat.txt | franco-arabic > chat-arabic.txt
+      franco-arabic --options "7abibi"
+
+  * Reads a sentence, or a whole file through a pipe
+  * Leaves links, e-mail addresses and prices as they are
+  * `--options` shows the other spellings of every word, and says which ones are a guess
+
+  It is the engine of ArabyBot's free Franco to Arabic page. The program is MIT, and its word list is
+  CC BY-SA 4.0.
+license: MIT AND CC-BY-SA-4.0
+icon: snap/local/icon.png
+website: https://arabybot.com/tools/franco-to-arabic?lang=en
+contact:
+  - https://arabybot.com/contact?lang=en
+  - support@arabybot.com
+source-code: https://github.com/arabybot/franco-arabic
+issues: https://github.com/arabybot/franco-arabic/issues
+
+base: core24
+version: '1.1.0'
+grade: stable
+confinement: strict
+platforms:
+  amd64:
+  arm64:
+
+parts:
+  franco-arabic:
+    plugin: npm
+    source: .
+    npm-include-node: true
+    npm-node-version: '24.11.1'
+
+apps:
+  franco-arabic:
+    command: bin/franco-arabic
+    plugs: [home]
