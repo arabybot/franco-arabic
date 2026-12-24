@@ -1,0 +1,17 @@
+{
+  "name": "@arabybot/franco-arabic",
+  "version": "1.0.0",
+  "description": "Franco Arabic (Arabizi) to Arabic script, Egyptian first. One file, no dependencies, browser and Node.js.",
+  "keywords": ["arabizi", "franco-arabic", "arabish", "arabic", "transliteration", "egyptian-arabic", "arabic-chat-alphabet", "nlp"],
+  "homepage": "https://arabybot.com/tools/franco-to-arabic?lang=en",
+  "repository": { "type": "git", "url": "git+https://github.com/arabybot/franco-arabic.git" },
+  "bugs": "https://github.com/arabybot/franco-arabic/issues",
+  "license": "MIT AND CC-BY-SA-4.0",
+  "author": "ArabyBot <support@arabybot.com> (https://arabybot.com)",
+  "main": "index.js",
+  "browser": "franco.js",
+  "bin": { "franco-arabic": "cli.js" },
+  "files": ["franco.js", "index.js", "cli.js", "words.txt", "NOTICE"],
+  "engines": { "node": ">=16" },
+  "scripts": { "test": "node test/score.js" }
+}
