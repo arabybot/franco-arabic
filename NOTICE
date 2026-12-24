@@ -1,6 +1,6 @@
-Code (franco.js, index.js, cli.js, test/score.js, build/make_words.py): MIT licence, see LICENSE.
+Code (franco.js, index.js, cli.js, Sources/, Tests/, test/score.js, build/make_words.py, build/make_swift.js): MIT licence, see LICENSE.
 
-words.txt: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+words.txt and its copy in Sources/FrancoArabic: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
   Made from build/colloquial.py, written by hand by ArabyBot, and from the Arabic word list of
   FrequencyWords by Hermit Dave (https://github.com/hermitdave/FrequencyWords, content/2018, CC BY-SA 4.0),
   which counts words in OpenSubtitles 2018. Changes: marks removed, the 32,000 most frequent words kept,

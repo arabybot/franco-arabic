@@ -42,6 +42,15 @@ In a page:
 </script>
 ```
 
+In an iOS or macOS app, or Swift on Linux, add `https://github.com/arabybot/franco-arabic` as a package (1.1.0 or later):
+
+```swift
+import FrancoArabic
+
+FrancoArabic.shared.convert("ana fel matar")            // أنا في المطار
+FrancoArabic.shared.spellings(of: "matar").map(\.text)  // best first
+```
+
 `parse()` returns the text in pieces. A piece that is a word has `source`, `text` (the best spelling) and `options`; a piece that is a space, a number or a link has `options: null`. `known: false` marks a word that is not in the list and was spelled from its letters.
 
 ## How it works
@@ -66,7 +75,8 @@ Weak points: rare names, Moroccan, Algerian and Tunisian Darija, and text that i
 | `franco.js` | the engine, for the browser and Node.js |
 | `words.txt` | the word list: one word per line, the last letter is its weight |
 | `index.js`, `cli.js` | Node.js entry and command line |
-| `build/` | the hand-written colloquial words and the script that makes `words.txt` |
+| `Package.swift`, `Sources/`, `Tests/` | the same engine in Swift, tested to answer exactly as the JavaScript does |
+| `build/` | the hand-written colloquial words and the scripts that make `words.txt` and the Swift tables |
 | `test/` | the two test sets and the score |
 
 ## Licence

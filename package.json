@@ -1,6 +1,6 @@
 {
   "name": "@arabybot/franco-arabic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Franco Arabic (Arabizi) to Arabic script, Egyptian first. One file, no dependencies, browser and Node.js.",
   "keywords": ["arabizi", "franco-arabic", "arabish", "arabic", "transliteration", "egyptian-arabic", "arabic-chat-alphabet", "nlp"],
   "homepage": "https://arabybot.com/tools/franco-to-arabic?lang=en",
