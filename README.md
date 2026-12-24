@@ -23,6 +23,13 @@ npx github:arabybot/franco-arabic "ezayak 3amel eh"
 cat chat.txt | npx github:arabybot/franco-arabic
 ```
 
+On Linux it is also [in the Snap Store](https://snapcraft.io/franco-arabic), with nothing else to install:
+
+```sh
+sudo snap install franco-arabic
+franco-arabic "ezayak 3amel eh"
+```
+
 ```js
 const franco = require('@arabybot/franco-arabic');   // npm install github:arabybot/franco-arabic
 
