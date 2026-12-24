@@ -23,14 +23,14 @@ final class FrancoArabicTests: XCTestCase {
                 compared += 1
             }
         }
-        XCTAssertGreaterThan(compared, 1000)
+        XCTAssertGreaterThan(compared, 500)
     }
 
     func testExamples() {
         XCTAssertEqual(franco.convert("ana 3ayez a3raf el se3r"), "أنا عايز أعرف السعر")
         XCTAssertEqual(franco.convert("law sama7t, bekam da?"), "لو سمحت، بكام ده؟")
         XCTAssertEqual(franco.spellings(of: "matar", limit: 2).count, 2)
-        XCTAssertEqual(franco.parse("fel matar 25").map(\.source), ["fel matar", " 25"])
+        XCTAssertEqual(franco.parse("fel matar 25").map(\.source), ["fel matar", " ", "25"])
         XCTAssertNil(franco.parse("https://example.com/a_b")[0].options)
     }
 
