@@ -31,7 +31,7 @@ franco-arabic "ezayak 3amel eh"
 ```
 
 ```js
-const franco = require('@arabybot/franco-arabic');   // npm install github:arabybot/franco-arabic
+const franco = require('@arabybot/franco-arabic');   // npm install @arabybot/franco-arabic
 
 franco.convert('ana fel matar');        // 'أنا في المطار'
 franco.parse('fel matar')[0].options;   // [{ text: 'في المطار', known: true, … }, { text: 'في المطر', … }, …]
