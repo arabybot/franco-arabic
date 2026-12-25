@@ -1,0 +1,23 @@
+[package]
+name = "franco-arabic"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Turns Franco Arabic (Arabizi, Arabish, the Arabic chat alphabet) into Arabic script, offline"
+license = "MIT AND CC-BY-SA-4.0"
+authors = ["ArabyBot <support@arabybot.com>"]
+homepage = "https://arabybot.com/tools/franco-to-arabic?lang=en"
+repository = "https://github.com/arabybot/franco-arabic"
+documentation = "https://docs.rs/franco-arabic"
+readme = "README.md"
+keywords = ["arabic", "arabizi", "franco", "transliteration", "nlp"]
+categories = ["text-processing", "internationalization", "command-line-utilities"]
+include = ["src/**", "tests/**", "README.md", "LICENSE", "NOTICE"]
+
+[dev-dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

@@ -49,6 +49,16 @@ In a page:
 </script>
 ```
 
+In Rust ([documentation](rust/README.md)):
+
+```sh
+cargo add franco-arabic --git https://github.com/arabybot/franco-arabic
+```
+
+```rust
+let arabic = franco_arabic::convert("ana fel matar");   // أنا في المطار
+```
+
 In an iOS or macOS app, or Swift on Linux, add `https://github.com/arabybot/franco-arabic` as a package (1.1.0 or later):
 
 ```swift
@@ -83,6 +93,7 @@ Weak points: rare names, Moroccan, Algerian and Tunisian Darija, and text that i
 | `words.txt` | the word list: one word per line, the last letter is its weight |
 | `index.js`, `cli.js` | Node.js entry and command line |
 | `Package.swift`, `Sources/`, `Tests/` | the same engine in Swift, tested to answer exactly as the JavaScript does |
+| `rust/` | the same engine as a Rust crate, tested the same way |
 | `build/` | the hand-written colloquial words and the scripts that make `words.txt` and the Swift tables |
 | `test/` | the two test sets and the score |
 

@@ -1,0 +1,12 @@
+Code: MIT licence, see LICENSE.
+
+src/words.txt: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+  Made from words written by hand by ArabyBot, and from the Arabic word list of FrequencyWords by Hermit Dave
+  (https://github.com/hermitdave/FrequencyWords, content/2018, CC BY-SA 4.0), which counts words in OpenSubtitles 2018.
+  Changes: marks removed, the 32,000 most frequent words kept, counts turned into one weight letter per word.
+
+tests/cases.json: the sentences are from two sets, both CC BY 4.0: one written by ArabyBot, and 233 sentences from
+  "arabic-to-arabizi" by akhanafer (https://huggingface.co/datasets/akhanafer/arabic-to-arabizi). The answers beside
+  them are what this engine gives, not the ones of the set.
+
+No customer message was used for any of these files.

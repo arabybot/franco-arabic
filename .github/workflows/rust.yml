@@ -1,0 +1,38 @@
+name: rust
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "23 6 1 * *"
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: rust
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        rust: ["1.70", stable, beta]
+    name: rust ${{ matrix.rust }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup toolchain install ${{ matrix.rust }} --profile minimal && rustup override set ${{ matrix.rust }} && cargo --version
+      - run: cargo build --release
+      - run: cargo test --release
+        if: matrix.rust != '1.70'
+      - run: ./target/release/franco-arabic --options "ezayak 3amel eh, fel matar"
+  style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup toolchain install stable --profile minimal -c clippy -c rustfmt
+      - run: cargo fmt --check && cargo clippy --all-targets -- -D warnings
+      - run: cargo doc --no-deps
+        env:
+          RUSTDOCFLAGS: -D warnings
+      - name: The rules, the words and the expected results are what the JavaScript gives
+        working-directory: .
+        run: node build/make_swift.js && node rust/make.js && git diff --exit-code
