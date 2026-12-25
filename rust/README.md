@@ -18,7 +18,7 @@ Try it on your own sentences in the browser: [Franco to Arabic converter](https:
 ## Use it
 
 ```sh
-cargo add franco-arabic --git https://github.com/arabybot/franco-arabic
+cargo add franco-arabic
 ```
 
 ```rust
@@ -37,7 +37,7 @@ The first call reads the word list of 36,000 words, which is part of the crate (
 ## Command line
 
 ```sh
-cargo install --git https://github.com/arabybot/franco-arabic franco-arabic
+cargo install franco-arabic
 franco-arabic "ezayak 3amel eh"
 franco-arabic --options "fel matar"
 franco-arabic < chat.txt

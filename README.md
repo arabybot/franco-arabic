@@ -52,7 +52,7 @@ In a page:
 In Rust ([documentation](rust/README.md)):
 
 ```sh
-cargo add franco-arabic --git https://github.com/arabybot/franco-arabic
+cargo add franco-arabic
 ```
 
 ```rust
